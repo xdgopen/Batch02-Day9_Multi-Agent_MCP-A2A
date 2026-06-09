@@ -1,0 +1,9 @@
+{
+  "url": "https://tuoitre.vn/chuyen-an-vn10-truy-to-227-bi-can-trong-do-co-ca-si-chi-dan-an-tay-2026040308051239.htm",
+  "title": "Fallback article - Chuyen An Vn10 Truy To 227 Bi Can Trong Do Co Ca Si Chi Dan An Tay 2026040308051239",
+  "source": "Offline fallback",
+  "date_published": "",
+  "date_crawled": "2026-06-09T17:07:52.388527",
+  "crawl_error": "HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /chuyen-an-vn10-truy-to-227-bi-can-trong-do-co-ca-si-chi-dan-an-tay-2026040308051239.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "content_markdown": "# Fallback article - Chuyen An Vn10 Truy To 227 Bi Can Trong Do Co Ca Si Chi Dan An Tay 2026040308051239\n\n**Source:** Offline fallback\n**URL:** https://tuoitre.vn/chuyen-an-vn10-truy-to-227-bi-can-trong-do-co-ca-si-chi-dan-an-tay-2026040308051239.htm\n**Crawl error:** HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /chuyen-an-vn10-truy-to-227-bi-can-trong-do-co-ca-si-chi-dan-an-tay-2026040308051239.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))\n\nBản ghi fallback được tạo khi worker không thể crawl nội dung thật từ URL. Metadata vẫn giữ URL gốc để pipeline có thể lưu, chuẩn hóa và kiểm thử. Khi có mạng hoặc Crawl4AI hoạt động, hãy chạy lại task để thay thế bằng nội dung thật."
+}

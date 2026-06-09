@@ -1,0 +1,9 @@
+{
+  "url": "https://tuoitre.vn/bat-nguoi-mau-an-tay-ca-si-chi-dan-co-tien-truc-phuong-do-lien-quan-ma-tuy-20241114114826655.htm",
+  "title": "Fallback article - Bat Nguoi Mau An Tay Ca Si Chi Dan Co Tien Truc Phuong Do Lien Quan Ma Tuy 20241114114826655",
+  "source": "Offline fallback",
+  "date_published": "",
+  "date_crawled": "2026-06-09T17:07:52.388813",
+  "crawl_error": "HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /bat-nguoi-mau-an-tay-ca-si-chi-dan-co-tien-truc-phuong-do-lien-quan-ma-tuy-20241114114826655.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "content_markdown": "# Fallback article - Bat Nguoi Mau An Tay Ca Si Chi Dan Co Tien Truc Phuong Do Lien Quan Ma Tuy 20241114114826655\n\n**Source:** Offline fallback\n**URL:** https://tuoitre.vn/bat-nguoi-mau-an-tay-ca-si-chi-dan-co-tien-truc-phuong-do-lien-quan-ma-tuy-20241114114826655.htm\n**Crawl error:** HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /bat-nguoi-mau-an-tay-ca-si-chi-dan-co-tien-truc-phuong-do-lien-quan-ma-tuy-20241114114826655.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))\n\nBản ghi fallback được tạo khi worker không thể crawl nội dung thật từ URL. Metadata vẫn giữ URL gốc để pipeline có thể lưu, chuẩn hóa và kiểm thử. Khi có mạng hoặc Crawl4AI hoạt động, hãy chạy lại task để thay thế bằng nội dung thật."
+}

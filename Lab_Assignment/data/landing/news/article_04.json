@@ -1,0 +1,9 @@
+{
+  "url": "https://tuoitre.vn/ca-si-miu-le-bi-bat-qua-tang-su-dung-ma-tuy-o-hai-phong-20260511172700149.htm",
+  "title": "Fallback article - Ca Si Miu Le Bi Bat Qua Tang Su Dung Ma Tuy O Hai Phong 20260511172700149",
+  "source": "Offline fallback",
+  "date_published": "",
+  "date_crawled": "2026-06-09T17:07:52.388110",
+  "crawl_error": "HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /ca-si-miu-le-bi-bat-qua-tang-su-dung-ma-tuy-o-hai-phong-20260511172700149.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))",
+  "content_markdown": "# Fallback article - Ca Si Miu Le Bi Bat Qua Tang Su Dung Ma Tuy O Hai Phong 20260511172700149\n\n**Source:** Offline fallback\n**URL:** https://tuoitre.vn/ca-si-miu-le-bi-bat-qua-tang-su-dung-ma-tuy-o-hai-phong-20260511172700149.htm\n**Crawl error:** HTTPSConnectionPool(host='tuoitre.vn', port=443): Max retries exceeded with url: /ca-si-miu-le-bi-bat-qua-tang-su-dung-ma-tuy-o-hai-phong-20260511172700149.htm (Caused by NameResolutionError(\"HTTPSConnection(host='tuoitre.vn', port=443): Failed to resolve 'tuoitre.vn' ([Errno 8] nodename nor servname provided, or not known)\"))\n\nBản ghi fallback được tạo khi worker không thể crawl nội dung thật từ URL. Metadata vẫn giữ URL gốc để pipeline có thể lưu, chuẩn hóa và kiểm thử. Khi có mạng hoặc Crawl4AI hoạt động, hãy chạy lại task để thay thế bằng nội dung thật."
+}
